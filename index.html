@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>林秋萍的個人網站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="主要導覽">
+      <a class="brand" href="#top">林秋萍</a>
+      <div class="nav-links">
+        <a href="#about">關於我</a>
+        <a href="#department">單位介紹</a>
+        <a href="#interests">興趣</a>
+        <a href="#contact">認識我</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Nice to meet you</p>
+        <h1>大家好，我是林秋萍，很高興認識新同學。</h1>
+        <p class="hero-text">
+          我是一個熱愛學習、喜歡旅遊和運動的人，也擅長用 PPTX 整理資料、介紹單位與活動內容。希望透過這個網站，讓同學更快認識我，也讓我們有更多話題可以開始聊天。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#about">認識秋萍</a>
+          <a class="button secondary" href="#interests">看看興趣</a>
+        </div>
+      </div>
+
+      <aside class="profile-panel" aria-label="個人資料">
+        <div class="profile-photo" aria-hidden="true">秋萍</div>
+        <div>
+          <p class="profile-name">林秋萍</p>
+          <p class="profile-meta">熱愛學習 / 旅遊 / 運動 / PPTX 簡報</p>
+        </div>
+        <ul class="quick-facts">
+          <li><span>個性</span><strong>親切、樂於交流</strong></li>
+          <li><span>喜歡</span><strong>學習新事物與認識新朋友</strong></li>
+          <li><span>擅長</span><strong>PPTX 單位介紹與資料整理</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">About Me</p>
+        <h2>關於我</h2>
+      </div>
+      <div class="text-block">
+        <p>
+          我是林秋萍，很開心有機會透過這個小網站向大家介紹自己。我喜歡學習新的知識，也喜歡把學到的內容整理成清楚、有重點的筆記或簡報。
+        </p>
+        <p>
+          平常我也喜歡旅遊和運動。旅遊讓我看見不同地方的文化與風景，運動則讓我保持活力。希望未來能和同學一起學習、互相幫忙，也一起分享生活中的有趣事情。
+        </p>
+      </div>
+    </section>
+
+    <section id="department" class="section split-section">
+      <div class="section-heading">
+        <p class="eyebrow">Presentation</p>
+        <h2>PPTX 單位介紹</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>整理重點</h3>
+          <p>我喜歡把複雜的資料整理成清楚的架構，讓聽的人可以快速了解單位特色與重要內容。</p>
+        </article>
+        <article class="feature-card">
+          <h3>視覺呈現</h3>
+          <p>製作 PPTX 時，我會注意版面、字體和圖片搭配，希望簡報看起來清楚又舒服。</p>
+        </article>
+        <article class="feature-card">
+          <h3>口語介紹</h3>
+          <p>介紹單位時，我會用自然的方式說明內容，讓同學更容易理解，也比較願意互動。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Interests</p>
+        <h2>我的興趣</h2>
+      </div>
+      <div class="tag-list">
+        <button type="button" data-interest="我喜歡學習新知識，遇到不懂的事情會想慢慢弄清楚，也很享受進步的感覺。">學習</button>
+        <button type="button" data-interest="我喜歡旅遊，因為可以看見不同風景、接觸不同文化，也能留下很多生活回憶。">旅遊</button>
+        <button type="button" data-interest="我喜歡運動，運動讓我保持精神和活力，也能讓心情變得更好。">運動</button>
+        <button type="button" data-interest="我喜歡製作 PPTX，尤其是把單位介紹、活動內容或重點資料整理得清楚好懂。">PPTX</button>
+      </div>
+      <p id="interest-output" class="interest-output">點選上方興趣，這裡會顯示更多介紹。</p>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="eyebrow">Be Friends</p>
+        <h2>歡迎來認識我</h2>
+      </div>
+      <p>
+        如果你也喜歡學習、旅遊、運動，或剛好想聊簡報製作，歡迎來找我聊天。希望我們可以成為一起學習、一起進步的新朋友。
+      </p>
+      <a class="button primary" href="mailto:your-email@example.com">寄信給我</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 林秋萍的個人網站。很高興認識你。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
